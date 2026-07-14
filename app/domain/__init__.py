@@ -1,0 +1,1 @@
+"""Pure document validation rules."""

@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.coverage
+htmlcov
+tmp
+tests
+8e49dc24-452e-41e2-a603-8b21352b854e.pdf
+
